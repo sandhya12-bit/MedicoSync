@@ -98,7 +98,19 @@ export function PatientDashboard() {
 }
 
 export function CaregiverDashboard() {
-  return <Dashboard title="Caregiver Dashboard" role="Caregiver" />
+  const { user } = useAuth()
+  return (
+    <DashboardLayout role="Caregiver" navItems={[{ to:'/caregiver', icon:'overview', label:'Overview' }]} activePath="/caregiver">
+      <div className="workspace-page-heading">
+        <div><span className="workspace-pill">Caregiver workspace</span><h1>Caregiver Dashboard</h1><p>Welcome, {user?.name}.</p></div>
+      </div>
+      <section className="workspace-card patient-dashboard-card">
+        <h2>Caregiver profile</h2>
+        <p>Keep your personal and professional details accurate.</p>
+        <Link className="workspace-primary-action" to="/caregiver/profile">Open My Profile</Link>
+      </section>
+    </DashboardLayout>
+  )
 }
 
 export function AdminDashboard() {

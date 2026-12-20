@@ -1,0 +1,16 @@
+.health-search {
+  position: relative;
+}
+
+.health-search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #758aa1;
+  stroke-width: 1.8;
+  transform: translateY(-50%);
+  pointer-events: none;
+}

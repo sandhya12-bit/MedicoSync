@@ -14,6 +14,7 @@ import {
   PatientDashboard,
 } from './pages/PublicPages'
 import PatientHealthProfilePage from './pages/PatientHealthProfilePage'
+import CaregiverProfilePage from './pages/CaregiverProfilePage'
 import './AppRestored.css'
 
 function App() {
@@ -38,6 +39,10 @@ function App() {
           <Route
             path="/caregiver"
             element={<ProtectedRoute roles={['caregiver']}><CaregiverDashboard /></ProtectedRoute>}
+          />
+          <Route
+            path="/caregiver/profile"
+            element={<ProtectedRoute roles={['caregiver']}><CaregiverProfilePage /></ProtectedRoute>}
           />
           <Route
             path="/admin"

@@ -1,7 +1,7 @@
 .landing,.workspace-layout { min-height:100vh; background:#f7f9fc; }
 .top-nav { height:84px; max-width:1180px; margin:0 auto; padding:0 24px; display:flex; align-items:center; justify-content:space-between; }
-.brand,.workspace-brand { display:inline-flex; align-items:center; gap:10px; color:#183153; font-size:21px; font-weight:750; text-decoration:none; }
-.brand-mark,.workspace-brand-mark { width:42px; height:42px; display:grid; place-items:center; border-radius:12px; color:#3976b9; background:#f8dde8; font-weight:800; }
+.brand { display:inline-flex; align-items:center; gap:10px; color:#183153; font-size:21px; font-weight:750; text-decoration:none; }
+.brand-mark { width:42px; height:42px; display:grid; place-items:center; border-radius:12px; color:#3976b9; background:#f8dde8; font-weight:800; }
 .nav-actions,.hero-actions { display:flex; align-items:center; gap:12px; }
 .primary-button,.outline-button,.workspace-primary-action { min-height:48px; display:inline-flex; align-items:center; justify-content:center; border-radius:10px; padding:12px 20px; font-weight:700; text-decoration:none; border:0; cursor:pointer; }
 .primary-button,.workspace-primary-action { color:white; background:#3976b9; }
@@ -22,25 +22,6 @@
 .preview-title { height:48px; margin-bottom:24px; }
 .preview-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
 .preview-grid div { height:150px; }
-.workspace-layout { display:grid; grid-template-columns:250px 1fr; }
-.workspace-sidebar { min-height:100vh; max-height:100vh; overflow-y:auto; display:flex; flex-direction:column; gap:30px; padding:28px 20px; color:white; background:#3976b9; }
-.workspace-brand { color:white; }
-.workspace-brand-mark { color:#3976b9; }
-.workspace-nav { display:flex; flex-direction:column; gap:8px; }
-.workspace-section-label { color:#dbeaff; font-size:.69rem; font-weight:800; letter-spacing:.12em; }
-.workspace-nav-link { display:flex; align-items:center; gap:10px; border-radius:9px; padding:11px 12px; color:white; text-decoration:none; font-weight:700; }
-.workspace-nav-link.active,.workspace-nav-link:hover { background:rgba(255,255,255,.16); }
-.layout-icon { width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; }
-.workspace-user { margin-top:auto; display:grid; grid-template-columns:40px 1fr auto; align-items:center; gap:8px; border-top:1px solid rgba(255,255,255,.22); padding-top:16px; }
-.workspace-avatar { width:40px; height:40px; display:grid; place-items:center; border-radius:50%; background:#dbeaff; color:#3976b9; font-weight:800; }
-.workspace-user-copy { display:flex; flex-direction:column; font-size:.82rem; }
-.workspace-user-logout { border:0; border-radius:8px; padding:7px; color:white; background:rgba(255,255,255,.14); cursor:pointer; }
-.workspace-main { min-width:0; }
-.workspace-topbar { height:68px; display:flex; align-items:center; justify-content:space-between; padding:0 34px; border-bottom:1px solid #dfe6ef; background:white; }
-.workspace-topbar>div:first-child { display:flex; flex-direction:column; }
-.workspace-topbar-actions { display:flex; gap:8px; }
-.workspace-icon-button { width:38px; height:38px; border:1px solid #dfe6ef; border-radius:50%; background:white; }
-.workspace-content { min-height:calc(100vh - 68px); padding:38px 32px; }
 .workspace-page-heading { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:24px; }
 .workspace-page-heading h1 { margin:8px 0 4px; color:#183153; }
 .workspace-pill { color:#3976b9; font-size:.72rem; font-weight:800; text-transform:uppercase; }
@@ -74,9 +55,6 @@
 .sr-only { position:absolute!important; width:1px!important; height:1px!important; padding:0!important; margin:-1px!important; overflow:hidden!important; clip:rect(0,0,0,0)!important; }
 @media (max-width:800px) {
   .landing-hero { grid-template-columns:1fr; gap:32px; padding-top:32px; }
-  .workspace-layout { grid-template-columns:1fr; }
-  .workspace-sidebar { min-height:auto; }
-  .workspace-nav { display:none; }
   .health-form,.health-inline-form { grid-template-columns:1fr; }
   .health-summary { grid-template-columns:1fr; }
 }
@@ -85,8 +63,6 @@
   .nav-actions { gap:6px; }
   .nav-actions .outline-button,.nav-actions .primary-button { min-height:40px; padding:8px 10px; }
   .hero-copy h1 { font-size:40px; }
-  .workspace-content { padding:24px 16px; }
-  .workspace-topbar { padding:0 16px; }
   .health-toolbar { flex-direction:column; }
   .health-list article { grid-template-columns:44px 1fr; }
   .item-actions { grid-column:2; }

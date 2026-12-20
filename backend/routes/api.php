@@ -3,6 +3,7 @@
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\HealthProfileController;
+use App\Http\Controllers\CaregiverProfileController;
 use App\Http\Controllers\AuthController;
 
 Route::prefix('auth')->group(function (): void {
@@ -42,4 +43,10 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::post('/health-profile/conditions', [HealthProfileController::class, 'storeCondition']);
     Route::put('/health-profile/conditions/{condition}', [HealthProfileController::class, 'updateCondition']);
     Route::delete('/health-profile/conditions/{condition}', [HealthProfileController::class, 'destroyCondition']);
+});
+
+Route::prefix('caregiver-profile')->middleware(['auth:sanctum', 'role:caregiver'])->group(function () {
+    Route::get('/', [CaregiverProfileController::class, 'show']);
+    Route::post('/', [CaregiverProfileController::class, 'store']);
+    Route::put('/', [CaregiverProfileController::class, 'update']);
 });

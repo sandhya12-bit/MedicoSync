@@ -24,6 +24,11 @@ class User extends Authenticatable
         return $this->hasOne(HealthProfile::class);
     }
 
+    public function caregiverProfile(): HasOne
+    {
+        return $this->hasOne(CaregiverProfile::class);
+    }
+
     /**
      * Get the attributes that should be cast.
      *

@@ -59,7 +59,9 @@ class HealthProfileController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
             'severity' => ['required', Rule::in(['Mild', 'Moderate', 'Severe'])],
+            'status' => ['required', Rule::in(['current', 'archived'])],
         ]);
+        $validated['status'] = $validated['status'];
         $allergy = $profile->allergies()->create($validated);
 
         return response()->json(['message' => 'Allergy added successfully.', 'data' => $allergy], 201);
@@ -72,6 +74,7 @@ class HealthProfileController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
             'severity' => ['required', Rule::in(['Mild', 'Moderate', 'Severe'])],
+            'status' => ['required', Rule::in(['current', 'archived'])],
         ]);
         $allergy->update($validated);
 
@@ -100,8 +103,9 @@ class HealthProfileController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
             'diagnosis_date' => ['nullable', 'date', 'before_or_equal:today'],
-            'status' => ['required', Rule::in(['Active', 'Managed', 'Resolved'])],
+            'status' => ['required', Rule::in(['current', 'archived'])],
         ]);
+        $validated['status'] = $validated['status'] === 'archived' ? 'Resolved' : 'Active';
         $condition = $profile->healthConditions()->create($validated);
 
         return response()->json(['message' => 'Health condition added successfully.', 'data' => $condition], 201);
@@ -114,8 +118,9 @@ class HealthProfileController extends Controller
             'name' => ['required', 'string', 'max:255'],
             'description' => ['nullable', 'string'],
             'diagnosis_date' => ['nullable', 'date', 'before_or_equal:today'],
-            'status' => ['required', Rule::in(['Active', 'Managed', 'Resolved'])],
+            'status' => ['required', Rule::in(['current', 'archived'])],
         ]);
+        $validated['status'] = $validated['status'] === 'archived' ? 'Resolved' : 'Active';
         $condition->update($validated);
 
         return response()->json(['message' => 'Health condition updated successfully.', 'data' => $condition->fresh()]);

@@ -14,6 +14,7 @@ class Allergy extends Model
         'name',
         'description',
         'severity',
+        'status',
     ];
 
     public function healthProfile(): BelongsTo
