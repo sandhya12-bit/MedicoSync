@@ -1,0 +1,70 @@
+.workspace-content { padding-top:38px!important; }
+.workspace-sidebar { overflow-y:auto; }
+.health-page-heading { display:flex; align-items:flex-end; justify-content:space-between; gap:20px; margin:8px 0 24px; }
+.health-page-heading h1 { margin:8px 0 4px; color:#183153; }
+.health-page-heading p { margin:0; color:#718096; }
+.health-toolbar { display:flex; align-items:center; gap:16px; margin-bottom:20px; }
+.health-search { position:relative; display:flex; align-items:center; flex:1 1 280px; min-width:280px; max-width:620px; }
+.health-search svg { position:absolute; left:14px; width:20px; height:20px; fill:none; stroke:#71849a; stroke-width:1.8; pointer-events:none; }
+.health-search input { width:100%; height:48px; border:1px solid #ccd7e4; border-radius:10px; padding:10px 14px 10px 43px; background:white; transition:.18s ease; }
+.health-search input:hover { border-color:#91abc8; background:#fbfdff; }
+.health-search input:focus { outline:none; border-color:#3976b9; box-shadow:0 0 0 4px rgba(57,118,185,.16); }
+.health-filter-tabs { display:inline-flex; overflow:hidden; border:1px solid #ccd7e4; border-radius:10px; background:white; }
+.health-filter-tabs button { min-height:46px; border:0; border-right:1px solid #ccd7e4; padding:8px 16px; color:#344966; background:white; cursor:pointer; transition:background .18s ease,color .18s ease; }
+.health-filter-tabs button:last-child { border-right:0; }
+.health-filter-tabs button:hover:not(.active) { background:#edf4fc; }
+.health-filter-tabs button.active { color:white; background:#3976b9; }
+.health-card { margin-bottom:18px; border:1px solid #e5ebf2; border-radius:16px; padding:24px; background:white; box-shadow:0 10px 30px rgba(31,57,92,.08); transition:transform .2s ease,box-shadow .2s ease; }
+.health-card:hover { transform:translateY(-2px); box-shadow:0 14px 34px rgba(31,57,92,.12); }
+.health-card-header { margin-bottom:22px; }
+.health-card-header h2,.health-card-heading h2 { margin:0; color:#183153; }
+.health-card-header p { margin:5px 0 0; color:#718096; }
+.health-card-heading { display:flex; align-items:center; justify-content:space-between; gap:16px; }
+.health-form { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px 16px; }
+.health-form-section { grid-column:1/-1; margin:8px 0 -2px; padding-bottom:8px; border-bottom:1px solid #edf1f5; color:#183153; }
+.health-field { display:flex; min-width:0; flex-direction:column; gap:6px; }
+.health-field label,.health-inline-form label { color:#344966; font-size:.88rem; font-weight:700; }
+.health-field input,.health-field select,.health-inline-form input,.health-inline-form select,.health-inline-form textarea {
+  width:100%; height:48px; border:1px solid #ccd7e4; border-radius:10px; padding:10px 12px; color:#183153; background:white;
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.health-inline-form textarea { height:48px; resize:vertical; }
+.health-field input:hover,.health-field select:hover,.health-inline-form input:hover,.health-inline-form select:hover,.health-inline-form textarea:hover { border-color:#91abc8; background:#fbfdff; }
+.health-field input:focus,.health-field select:focus,.health-inline-form input:focus,.health-inline-form select:focus,.health-inline-form textarea:focus { outline:none; border-color:#3976b9; box-shadow:0 0 0 4px rgba(57,118,185,.16); }
+.health-field input.input-error,.health-field select.input-error { border-color:#c9362b; background:#fffafa; }
+.health-field input.input-error:focus,.health-field select.input-error:focus { box-shadow:0 0 0 4px rgba(201,54,43,.14); }
+.health-field-error { color:#b42318; font-size:.76rem; }
+.health-actions { grid-column:1/-1; display:flex; gap:10px; align-items:center; }
+.health-primary-button,.health-profile-form-card .health-primary-button { min-height:48px; border:0; border-radius:10px; padding:10px 18px; color:white; background:#3976b9; font-weight:800; cursor:pointer; transition:background .18s ease,transform .18s ease,box-shadow .18s ease,opacity .18s ease; }
+.health-primary-button:hover:not(:disabled) { background:#315f99; transform:translateY(-2px); box-shadow:0 8px 18px rgba(49,95,153,.22); }
+.health-primary-button:active:not(:disabled) { transform:scale(.985); }
+.health-primary-button:disabled { opacity:.62; cursor:not-allowed; transform:none!important; box-shadow:none!important; }
+.health-error,.health-success { display:flex; flex-direction:column; gap:3px; margin-bottom:16px; border-radius:10px; padding:12px 14px; }
+.health-error { color:#8f1d14; background:#fff0ee; }
+.health-error strong { font-size:.95rem; }
+.health-error span { color:inherit; }
+.health-success { color:#24633e; background:#edf8f1; }
+.health-loading { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-bottom:18px; }
+.health-loading span { height:90px; border-radius:12px; background:linear-gradient(90deg,#e7edf5,#f4f7fb,#e7edf5); background-size:200% 100%; animation:health-pulse 1.2s ease-in-out infinite; }
+.health-empty-state { display:flex; flex-direction:column; align-items:center; gap:4px; padding:28px 16px; color:#718096; text-align:center; }
+.health-empty-state strong { color:#344966; }
+.health-inline-form { display:grid!important; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:18px; }
+.health-inline-form label { display:flex; flex-direction:column; gap:6px; }
+.health-list { display:grid; gap:12px; }
+.health-list article { display:grid; grid-template-columns:44px 1fr auto; gap:12px; border:1px solid #e3e9f0; border-radius:12px; padding:14px; background:white; }
+.health-record-icon { width:44px; height:44px; display:grid; place-items:center; border-radius:12px; color:#3976b9; background:#edf4fc; font-weight:800; }
+.health-summary { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.health-summary div { display:flex; flex-direction:column; border-radius:10px; padding:14px; background:#f6f8fb; }
+@keyframes health-pulse { to { background-position:-200% 0; } }
+@media (prefers-reduced-motion:reduce) {
+  .health-card,.health-search input,.health-field input,.health-field select,.health-primary-button,.health-filter-tabs button,.health-loading span { transition:none!important; animation:none!important; }
+  .health-card:hover,.health-primary-button:hover:not(:disabled) { transform:none; }
+}
+@media (max-width:800px) {
+  .health-toolbar { align-items:stretch; flex-direction:column; }
+  .health-search { max-width:none; min-width:0; }
+  .health-filter-tabs { align-self:flex-start; }
+  .health-form,.health-inline-form { grid-template-columns:1fr; }
+  .health-summary { grid-template-columns:1fr; }
+  .health-loading { grid-template-columns:1fr; }
+}
